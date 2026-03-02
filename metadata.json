@@ -1,0 +1,5 @@
+{
+  "name": "Storyboard AI Architect",
+  "description": "Generate professional 3x3 storyboard prompts from reference images with automatic context extraction and multi-language support.",
+  "requestFramePermissions": []
+}
